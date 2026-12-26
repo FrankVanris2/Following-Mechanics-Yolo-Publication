@@ -1,6 +1,6 @@
 # Following Mechanics with our YOLO Model
 
-**Authors:** Frank Vanris, Igor Janotti, Trong Duong, Joseph Hoang
+**Authors:** Frank Vanris, [Igor Janotti](https://github.com/IgorJanGit), [Trong Duong](https://github.com/TrongDuongSeattle), [Joseph Hoang](https://github.com/j03hoang)
 
 **Originally published:** December 30, 2024, on [Ready Tensor](https://app.readytensor.ai/publications/following-mechanics-with-our-yolo-model-hdKQGDqLbZsZ), which goes offline on December 30, 2026. This is a preserved copy.
 
